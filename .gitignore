@@ -1,0 +1,8 @@
+CompressedModel/
+env/
+*.pth
+*.h5
+*.zip
+*.onnx
+8,db
+
